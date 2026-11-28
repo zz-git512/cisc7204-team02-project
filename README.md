@@ -93,4 +93,4 @@ Then **Kernel → Restart & Run All**. Every code cell executes top to bottom wi
 - The 300-minute upper cap of an earlier draft was removed; two longer films are retained, and every model reports its own n.
 - Budget is missing for 30.2% of films, so the regression uses 69.8% of the raw sample; this coverage is disclosed and no causal claim is made.
 
-**GitHub repository (deliverable 7):** upload this same folder to a **public** GitHub repository and paste its URL here before submission, e.g. `https://github.com/<your-account>/cisc7204-team02-project`. The repository must contain all components of this archive (README, data, notebook, codebook, figures, script). See the submission instructions accompanying this archive for the exact URL field.
+**GitHub repository (deliverable 7):** https://github.com/zz-git512/cisc7204-team02-project — this public repository contains all components of this archive (README, data, notebook, codebook, figures, script).
