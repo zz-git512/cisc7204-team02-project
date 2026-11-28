@@ -1,0 +1,15 @@
+Dataset: Movie Industry, Daniel Grijalva.
+Source: https://www.kaggle.com/datasets/danielgrijalvas/movies
+Archive endpoint: https://www.kaggle.com/api/v1/datasets/download/danielgrijalvas/movies
+Downloaded: 2026-11-06.
+File: movies.csv (7,668 rows; 15 columns).
+SHA256: addcc5390a8ebca83ff24f8b8de9341ca21ed8572931fd0a055b7c212d21e142
+
+Install requirements.txt, then open the notebook and Run All, or run python analysis.py from this folder.
+The included notebook contains outputs from actual sequential Python execution. It was not validated in the user's local Jupyter application. Figures and numerical tables are in analysis_outputs.
+
+The revised analysis removes the original notebook's arbitrary 300-minute upper cap; this adds two films to the primary analysis. Model populations are reported separately. Primary genre is taken from the single source genre column.
+
+Method documentation:
+https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.RegressionResults.compare_f_test.html
+https://www.statsmodels.org/stable/generated/statsmodels.regression.linear_model.RegressionResults.get_robustcov_results.html
